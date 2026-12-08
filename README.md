@@ -2,6 +2,13 @@
 
 I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I work mostly in Python, on market risk and portfolios. The chart above is one year of an equity portfolio simulated from its real daily returns, with the worst 5% of years in red.
 
+## Apps
+
+| App | Web | Windows |
+| --- | --- | --- |
+| **PULSO** · Training, nutrition and recovery | [Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) · PULSO account | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) · Private GitHub release |
+| **Autopilot** · Personal finance and investing simulations | [Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) · Private ChatGPT access | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
+
 ## Risk and portfolios
 
 Every chart here comes from [quant-portfolio](https://github.com/albertodoradofernandez-sys/quant-portfolio), five projects with their code, data and tests.
