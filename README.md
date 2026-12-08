@@ -7,7 +7,7 @@ I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I wo
 | App | Web | Windows |
 | --- | --- | --- |
 | **PULSO** | [Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) |
-| **Autopilot** | [Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
+| **Autopilot** | [Open Autopilot Web](https://autopilot.albertodoradofernandez.workers.dev/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
 | **Ascend** | [Open Ascend Web](https://ascend.albertodoradofernandez.workers.dev/) | [Download Ascend](https://github.com/albertodoradofernandez/ascend-datos/releases/latest) |
 
 ## Risk and portfolios
@@ -61,10 +61,10 @@ Training, nutrition, recovery and progress in one app.<br>
 
 ### Autopilot
 
-<a href="https://autopilot-alberto.singleolive129.chatgpt.site/"><img src="img/autopilot-icon.svg" width="72" align="left" alt="Autopilot" /></a>
+<a href="https://autopilot.albertodoradofernandez.workers.dev/"><img src="img/autopilot-icon.svg" width="72" align="left" alt="Autopilot" /></a>
 
 Track your finances and test investing strategies with simulated money.<br>
-[Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest)
+[Open Autopilot Web](https://autopilot.albertodoradofernandez.workers.dev/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest)
 
 <br clear="left">
 
