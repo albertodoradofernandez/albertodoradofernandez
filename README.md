@@ -6,8 +6,8 @@ I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I wo
 
 | App | Web | Windows |
 | --- | --- | --- |
-| **PULSO** | [Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) (PULSO account) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) (Private GitHub release) |
-| **Autopilot** | [Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) (Private ChatGPT access) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
+| **PULSO** | [Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) |
+| **Autopilot** | [Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
 | **Ascend** | [Open Ascend Web](https://ascend.albertodoradofernandez.workers.dev/) | [Download Ascend](https://github.com/albertodoradofernandez/ascend-datos/releases/latest) |
 
 ## Risk and portfolios
@@ -55,7 +55,7 @@ Every chart here comes from [quant-portfolio](https://github.com/albertodoradofe
 <a href="https://pulso.albertodoradofernandez.workers.dev/"><img src="img/pulso-icon.svg" width="72" align="left" alt="PULSO" /></a>
 
 Training, nutrition, recovery and progress in one app.<br>
-[Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) (PULSO account) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) (Private GitHub release)
+[Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest)
 
 <br clear="left">
 
@@ -64,7 +64,7 @@ Training, nutrition, recovery and progress in one app.<br>
 <a href="https://autopilot-alberto.singleolive129.chatgpt.site/"><img src="img/autopilot-icon.svg" width="72" align="left" alt="Autopilot" /></a>
 
 Track your finances and test investing strategies with simulated money.<br>
-[Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) (Private ChatGPT access) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest)
+[Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest)
 
 <br clear="left">
 
