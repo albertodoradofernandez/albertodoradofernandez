@@ -68,7 +68,37 @@ Track your finances and test investing strategies with simulated money.<br>
 
 <br clear="left">
 
-#<details>
+### Ascend
+
+<a href="https://ascend.albertodoradofernandez.workers.dev/"><img src="img/ascend-icon.svg" width="72" align="left" alt="Ascend" /></a>
+
+Compare your AION 2 character with the top of your class and see what to upgrade first.<br>
+[Open Ascend Web](https://ascend.albertodoradofernandez.workers.dev/) | [Download Ascend](https://github.com/albertodoradofernandez/ascend-datos/releases/latest)
+
+<br clear="left">
+
+### Autopilot strategy backtest
+
+<a href="https://github.com/albertodoradofernandez-sys/autopilot-updates/releases/latest"><img src="img/autopilot.svg" width="100%" alt="Autopilot. A rotation strategy against buying and holding, before and after 2024." /></a>
+
+The chart shows one of those tests since 2021. The strategy (green) was tuned with data up to 2023, and the shaded part is what came after. It beat the S&P 500 (blue), but since 2024 it made less than simply holding all the assets (purple).
+
+<details>
+<summary>Autopilot features</summary>
+
+- **Your money:** accounts, debts and investments in one place, with your net worth at current prices.
+- **Your plan:** how much to keep as a cushion, how much to invest each month, your goals, and a simulator for "what if" questions.
+- **Markets:** charts for stocks, funds, indexes and crypto, and news about what you own.
+- **Strategy tests:** monthly rotation, trend rules and a trading bot, always with simulated money and compared with buying and holding.
+- **Assistant:** ask about your money by voice or text, or tell it what has changed and it updates the app.
+
+</details>
+
+## Master's thesis
+
+A Streamlit app that scores how optimistic the chairman's letters of IBEX 35 companies are and compares that with their results. I'll publish the code after the defense, in July 2027.
+
+<details>
 <summary>En español</summary>
 <br>
 
