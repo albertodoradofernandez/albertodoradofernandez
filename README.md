@@ -6,8 +6,9 @@ I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I wo
 
 | App | Web | Windows |
 | --- | --- | --- |
-| **PULSO** · Training, nutrition and recovery | [Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) · PULSO account | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) · Private GitHub release |
-| **Autopilot** · Personal finance and investing simulations | [Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) · Private ChatGPT access | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
+| **PULSO** | [Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) (PULSO account) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) (Private GitHub release) |
+| **Autopilot** | [Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) (Private ChatGPT access) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
+| **Ascend** | [Open Ascend Web](https://ascend.albertodoradofernandez.workers.dev/) | [Download Ascend](https://github.com/albertodoradofernandez/ascend-datos/releases/latest) |
 
 ## Risk and portfolios
 
@@ -47,39 +48,32 @@ Every chart here comes from [quant-portfolio](https://github.com/albertodoradofe
   </tr>
 </table>
 
-## Autopilot
+## About the apps
 
-<a href="https://github.com/albertodoradofernandez-sys/autopilot-updates/releases/latest"><img src="img/autopilot.svg" width="100%" alt="Autopilot. A rotation strategy against buying and holding, before and after 2024." /></a>
+### PULSO
 
-A Windows app to manage your own money and test investing ideas before using them. Built with Rust and Tauri. [Download it](https://github.com/albertodoradofernandez-sys/autopilot-updates/releases/latest).
+<a href="https://pulso.albertodoradofernandez.workers.dev/"><img src="img/pulso-icon.svg" width="72" align="left" alt="PULSO" /></a>
 
-- **Your money:** accounts, debts and investments in one place, with your net worth at current prices.
-- **Your plan:** how much to keep as a cushion, how much to invest each month, your goals, and a simulator for "what if" questions.
-- **Markets:** charts for stocks, funds, indexes and crypto, and news about what you own.
-- **Strategy tests:** monthly rotation, trend rules and a trading bot, always with simulated money and compared with buying and holding.
-- **Assistant:** ask about your money by voice or text, or tell it what has changed and it updates the app.
-
-The chart shows one of those tests since 2021. The strategy (green) was tuned with data up to 2023, and the shaded part is what came after. It beat the S&P 500 (blue), but since 2024 it made less than simply holding all the assets (purple).
-
-## Master's thesis
-
-A Streamlit app that scores how optimistic the chairman's letters of IBEX 35 companies are and compares that with their results. I'll publish the code after the defense, in July 2027.
-
-## Ascend
-
-<a href="https://github.com/albertodoradofernandez-sys/ascend-datos"><img src="https://raw.githubusercontent.com/albertodoradofernandez-sys/ascend-datos/main/docs/logo.svg" width="72" align="left" alt="Ascend" /></a>
-
-A free Windows app for AION 2 players. It compares your character with the top of its class and tells you what to upgrade first. Built with Rust, Tauri and Svelte.<br>
-[Download it](https://github.com/albertodoradofernandez-sys/ascend-datos/releases/latest) or [use it in the browser](https://ascend.albertodoradofernandez.workers.dev).
+Training, nutrition, recovery and progress in one app.<br>
+[Open PULSO Web](https://pulso.albertodoradofernandez.workers.dev/) (PULSO account) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) (Private GitHub release)
 
 <br clear="left">
 
-<details>
+### Autopilot
+
+<a href="https://autopilot-alberto.singleolive129.chatgpt.site/"><img src="img/autopilot-icon.svg" width="72" align="left" alt="Autopilot" /></a>
+
+Track your finances and test investing strategies with simulated money.<br>
+[Open Autopilot Web](https://autopilot-alberto.singleolive129.chatgpt.site/) (Private ChatGPT access) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest)
+
+<br clear="left">
+
+#<details>
 <summary>En español</summary>
 <br>
 
 Estudio el Máster en Financial Analytics e IA aplicada a las finanzas en la UCJC, en Madrid. Trabajo sobre todo con Python, en riesgo de mercado y carteras.
 
-Los gráficos salen de [quant-portfolio](https://github.com/albertodoradofernandez-sys/quant-portfolio), cinco proyectos de VaR, optimización de carteras, momentum, modelos de factores y valoración de opciones. Mi TFM mide el optimismo de las cartas del presidente de las empresas del IBEX 35 y lo compara con sus resultados. También he hecho [Autopilot](https://github.com/albertodoradofernandez-sys/autopilot-updates), una app para llevar tus cuentas e inversiones, planificar el ahorro, seguir los mercados y probar estrategias con dinero simulado, con un asistente por voz, y [Ascend](https://github.com/albertodoradofernandez-sys/ascend-datos), una app gratuita para jugadores de AION 2.
+Los gráficos salen de [quant-portfolio](https://github.com/albertodoradofernandez-sys/quant-portfolio), cinco proyectos de VaR, optimización de carteras, momentum, modelos de factores y valoración de opciones. Mi TFM mide el optimismo de las cartas del presidente de las empresas del IBEX 35 y lo compara con sus resultados. También he hecho [PULSO](https://pulso.albertodoradofernandez.workers.dev/), una app de entrenamiento y nutrición, [Autopilot](https://github.com/albertodoradofernandez-sys/autopilot-updates), una app para llevar tus cuentas e inversiones, planificar el ahorro, seguir los mercados y probar estrategias con dinero simulado, con un asistente por voz, y [Ascend](https://github.com/albertodoradofernandez-sys/ascend-datos), una app gratuita para jugadores de AION 2.
 
 </details>
