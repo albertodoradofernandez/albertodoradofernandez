@@ -6,7 +6,7 @@ I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I wo
 
 | App | Web | Windows |
 | --- | --- | --- |
-| **PULSO** | [Open PULSO Web](https://pulso-web.albertodoradofernandez.workers.dev/?inicio) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest) |
+| **PULSO** | [Open PULSO Web](https://pulso-web.albertodoradofernandez.workers.dev/?inicio) | [Download PULSO](https://github.com/albertodoradofernandez/pulso-updates/releases/latest) |
 | **Autopilot** | [Open Autopilot Web](https://autopilot.albertodoradofernandez.workers.dev/) | [Download Autopilot](https://github.com/albertodoradofernandez/autopilot-updates/releases/latest) |
 | **Ascend** | [Open Ascend Web](https://ascend.albertodoradofernandez.workers.dev/about/) | [Download Ascend](https://github.com/albertodoradofernandez/ascend-datos/releases/latest) |
 
@@ -55,7 +55,7 @@ Every chart here comes from [quant-portfolio](https://github.com/albertodoradofe
 <a href="https://pulso-web.albertodoradofernandez.workers.dev/?inicio"><img src="img/pulso-icon.svg" width="72" align="left" alt="PULSO" /></a>
 
 Training, nutrition, recovery and progress in one app.<br>
-[Open PULSO Web](https://pulso-web.albertodoradofernandez.workers.dev/?inicio) | [Download PULSO](https://github.com/albertodoradofernandez/pulso/releases/latest)
+[Open PULSO Web](https://pulso-web.albertodoradofernandez.workers.dev/?inicio) | [Download PULSO](https://github.com/albertodoradofernandez/pulso-updates/releases/latest)
 
 <br clear="left">
 
