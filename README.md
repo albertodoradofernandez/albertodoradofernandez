@@ -1,6 +1,6 @@
 <img src="img/hero.svg" width="100%" alt="Alberto Dorado, market risk and portfolios. Animated chart of 200 simulated years of an equity portfolio." />
 
-I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I work mostly in Python, on market risk and portfolios. On the side, I also build AI agents on top of existing models. The chart above is one year of an equity portfolio simulated from its real daily returns, with the worst 5% of years in red.
+I'm doing an MSc in Financial Analytics & AI in Finance at UCJC, in Madrid. I work mostly in Python, on market risk and portfolios. The chart above is one year of an equity portfolio simulated from its real daily returns, with the worst 5% of years in red.
 
 ## Apps
 
@@ -48,11 +48,11 @@ Every chart here comes from [quant-portfolio](https://github.com/albertodoradofe
   </tr>
 </table>
 
-## Also: AI agents
+## Also: automating with AI
 
-- **Back-office agent for a family restaurant.** Scheduled Claude agents read the supplier invoices and delivery notes that arrive by email, check that they match, track what each product costs over time and prepare the monthly package for the accountant (Excel, PDF and a draft email, never sent on their own). It has been in use every week since November 2026 and has read 126 invoices from 11 suppliers. The code stays private because it handles the business's data.
-- **[Master's thesis](#masters-thesis).** AI that scores how optimistic the chairman's letters of IBEX 35 companies are and compares it with their results.
-- **[Autopilot](https://autopilot.albertodoradofernandez.workers.dev/) assistant.** Ask about your money by voice or text, or tell it what has changed and it updates the app.
+- **My family's bar.** Every week Claude checks the supplier invoices against the delivery notes that come in by email, and once a month it puts together prices and paperwork for the accountant. We've used it since November 2026. The code is private because it has the bar's data.
+- **[Master's thesis](#masters-thesis).** Scoring how optimistic IBEX 35 chairman's letters are.
+- **[Autopilot](https://autopilot.albertodoradofernandez.workers.dev/).** A voice and text assistant for your money.
 
 ## About the apps
 
@@ -108,7 +108,7 @@ A Streamlit app that scores how optimistic the chairman's letters of IBEX 35 com
 <summary>En español</summary>
 <br>
 
-Estudio el Máster en Financial Analytics e IA aplicada a las finanzas en la UCJC, en Madrid. Trabajo sobre todo con Python, en riesgo de mercado y carteras. Además, construyo agentes de IA sobre modelos ya existentes: por ejemplo, unos agentes programados revisan cada semana las facturas y albaranes de un restaurante familiar, siguen los precios de cada producto y preparan el paquete mensual para la gestoría.
+Estudio el Máster en Financial Analytics e IA aplicada a las finanzas en la UCJC, en Madrid. Trabajo sobre todo con Python, en riesgo de mercado y carteras. También automatizo con IA tareas del bar de mi familia, como revisar facturas y albaranes.
 
 Los gráficos salen de [quant-portfolio](https://github.com/albertodoradofernandez/quant-portfolio), cinco proyectos de VaR, optimización de carteras, momentum, modelos de factores y valoración de opciones. Mi TFM mide el optimismo de las cartas del presidente de las empresas del IBEX 35 y lo compara con sus resultados. También he hecho [PULSO](https://pulso-web.albertodoradofernandez.workers.dev/?inicio), una app de entrenamiento y nutrición, [Autopilot](https://github.com/albertodoradofernandez/autopilot-updates), una app para llevar tus cuentas e inversiones, planificar el ahorro, seguir los mercados y probar estrategias con dinero simulado, con un asistente por voz, y [Ascend](https://github.com/albertodoradofernandez/ascend-datos), una app gratuita para jugadores de AION 2.
 
